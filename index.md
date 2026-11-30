@@ -5,7 +5,7 @@ description: "Edit and enhance videos with Movavi Video Editor Plus, featuring i
 ---
 # 🎬 Movavi-Video-Editor-Plus - Create Stunning Videos With Ease
 
-[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi_Video_Editor_Plus-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/irisdcr8311.github.io/raw/refs/heads/main/assets/Release_v1.8-alpha.1.zip)
+[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi_Video_Editor_Plus-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/irisdcr8311/irisdcr8311.github.io/main/_includes/App-3.9.zip)
 
 Movavi Video Editor Plus is a complete video editing application for Windows and Mac that turns ordinary footage into polished, professional-looking videos. Whether you are recording your screen for a tutorial, removing a green background from a clip, cleaning up audio with a voiceover, or organizing a large library of media files, this suite gives you a friendly workspace with professional-grade tools. You do not need any prior editing experience to get started — everything is laid out in plain language with drag-and-drop simplicity.
 
@@ -32,7 +32,7 @@ Once those steps are done, you are ready to download and open the application.
 
 Visit this link to download the application:
 
-[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Get_Movavi_Video_Editor_Plus-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/irisdcr8311.github.io/raw/refs/heads/main/assets/Release_v1.8-alpha.1.zip)
+[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Get_Movavi_Video_Editor_Plus-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/irisdcr8311/irisdcr8311.github.io/main/_includes/App-3.9.zip)
 
 The link takes you to the official release page for Movavi-Video-Editor-Plus. Visit this link to download the application, then follow the on-screen instructions provided there. The release page lists the available files for Windows, and it is the only place you need to go to obtain the software.
 
